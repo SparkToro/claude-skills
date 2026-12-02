@@ -1,2 +1,5 @@
 dist/
 .DS_Store
+# Test plans and run logs hold real report IDs; keep them out of this public repo.
+tests/
+test-runs/

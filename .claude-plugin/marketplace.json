@@ -11,11 +11,15 @@
     {
       "name": "sparktoro",
       "source": "./plugins/sparktoro",
-      "description": "Audience research skills plus the SparkToro connector: find where any audience spends time online, what they read, watch, listen to and follow.",
-      "version": "0.1.0",
+      "description": "Audience research and marketing skills plus the SparkToro connector: ICPs, competitor analysis, outreach lists, Reddit strategy, direct ad buys, client pitches and budget plans built on SparkToro audience data.",
+      "version": "0.2.0",
       "homepage": "https://sparktoro.com/mcp",
       "category": "marketing",
-      "keywords": ["audience research", "marketing", "sparktoro"]
+      "keywords": [
+        "audience research",
+        "marketing",
+        "sparktoro"
+      ]
     }
   ]
 }
