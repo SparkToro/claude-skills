@@ -85,6 +85,10 @@ Want to contribute a skill or improve one of these? Email support@sparktoro.com.
 
 What changed in each release: [CHANGELOG.md](CHANGELOG.md).
 
+## License
+
+Apache License 2.0. See [LICENSE](LICENSE). Contributions are accepted under the same license.
+
 ---
 
 ## Maintainers
