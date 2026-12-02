@@ -1,7 +1,7 @@
 {
   "name": "sparktoro",
-  "version": "0.1.0",
-  "description": "Audience research with SparkToro data: where an audience spends time online, what they read, watch, listen to and follow.",
+  "version": "0.2.0",
+  "description": "Audience research and marketing skills plus the SparkToro connector: ICPs, competitor analysis, outreach lists, Reddit strategy, direct ad buys, client pitches and budget plans built on SparkToro audience data.",
   "author": {
     "name": "SparkToro",
     "email": "support@sparktoro.com",
@@ -9,5 +9,9 @@
   },
   "homepage": "https://sparktoro.com/mcp",
   "repository": "https://github.com/SparkToro/claude-skills",
-  "keywords": ["audience research", "marketing", "sparktoro"]
+  "keywords": [
+    "audience research",
+    "marketing",
+    "sparktoro"
+  ]
 }
