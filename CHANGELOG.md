@@ -13,6 +13,8 @@ Easier-to-read deliverables, from tester feedback:
   to reuse the report.
 - **Tables instead of text blocks.** The audience digest, ICP card and pitch slide blocks are now
   tables, and lists with repeated fields (phrases, messaging, rules, content ideas) are too.
+- **Older reports are found and reused.** Skills page through every `list_reports` page before
+  proposing a new report, instead of checking only the newest 50.
 
 ## Plugin 0.2.0 (marketing skills 1.4) · 2026-12-01
 

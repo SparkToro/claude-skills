@@ -22,6 +22,8 @@ The output is a side-by-side matrix and a short list of opportunities the client
    Unattended runs (a scheduled task, a "don't ask me" instruction, or no way to get a reply this turn) use existing reports only, unless the user approved new ones in advance.
    - **Slow is not failed.** A report still processing keeps its `report_id`; never create another
      because one is slow. Only a `failed` status justifies a retry, and that still needs a yes.
+   - **Check older reports too.** If no report on the first `list_reports` page fits, page with `scroll`
+     until one does or `scroll` is null. Only then propose a new one.
    - **One replacement per audience, at most.** If the replacement still doesn't fit, use the better
      report, flag the issue, and continue.
 2. **Coverage is US, Canada and UK only.** For any other market, say so at the start. Offer clearly

@@ -28,7 +28,7 @@ If the user gives you a topic, ask one clarifying question to turn it into peopl
 
 ### 3. Check for an existing report first
 
-Call `list_reports` before creating anything. If a matching report exists, reuse it, since every new report uses the user's quota. Check `get_quota` when the user may be close to their limit.
+Call `list_reports` before creating anything. If the first page has no match, page through older reports with `scroll` until it's null. If a matching report exists, reuse it, since every new report uses the user's quota. Check `get_quota` when the user may be close to their limit.
 
 ### 4. Create the report and wait
 

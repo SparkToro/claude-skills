@@ -16,7 +16,7 @@ invent data to fill the gap.
 
 | Tool | Returns | Key parameters | Speed |
 | --- | --- | --- | --- |
-| `list_reports` | Recent reports: `report_id`, name, prompt, status, date | `limit` 1–50 | Fast |
+| `list_reports` | Recent reports: `report_id`, name, prompt, status, date | `limit` 1–50, `scroll` for the next page | Fast |
 | `get_quota` | Plan, reports used and remaining, billing dates, locked sections | none | Fast |
 | `create_report` | Starts a report. **Uses 1 report from the monthly quota** | `prompt` (people), `location` = `us`, `ca` or `uk` | ~20–40 s to build |
 | `get_report_status` | `processing`, `ready` or `failed` | `report_id` | Fast |
@@ -38,7 +38,10 @@ invent data to fill the gap.
 
 ## 2. Report lifecycle, quota and modes
 
-1. **Reuse first.** Call `list_reports` (limit 50) and match on name and prompt. Look for an
+1. **Reuse first.** Call `list_reports` (limit 50) and match on name and prompt. Each call returns one
+   page, newest first. If nothing matches and `scroll` isn't null, call it again with that `scroll`
+   value, and keep going until you find a match or `scroll` is null. Never propose a new report until
+   you've checked every page. Look for an
    **audience digest** (section 8) earlier in the conversation or in a document the user points to.
    If two reports could match, ask which.
 2. **Quota preflight.** Call `get_quota` and work out how many new reports the run needs, then state
