@@ -8,7 +8,7 @@ description: Turn SparkToro audience research into a launch or campaign budget p
 Answer "We're launching X. Here's our audience research. Where should we spend our $N?" with a plan
 grounded in SparkToro data and real, cited costs.
 
-*Version 1.4 · 2026-12-01. Originally designed by Amanda at SparkToro; revised after test runs on B2B
+*Version 1.5 · 2026-12-14. Originally designed by Amanda at SparkToro; revised after test runs on B2B
 and games audiences.*
 
 ## Critical rules (always apply)
@@ -25,7 +25,7 @@ and games audiences.*
    figure a published market average, not a quote. Never forecast revenue or return on spend.
 4. **Contacts:** only published business contacts. Never guess email addresses.
 5. **Show the evidence.** Every channel cites its SparkToro evidence, and every cost cites its source
-   page and date. Put the report IDs and pull date in the plan.
+   page and date. Include the audience digest in the plan.
 6. **Pull without stopping to ask.** Running this skill counts as the user naming the SparkToro
    sections below.
 7. **No audiences of minors.** Build the audience around adult buyers if the product is used by
@@ -36,6 +36,12 @@ and games audiences.*
    - An existing report built around minors is used for its source lists only, never its
      demographics.
    - Use the market's currency: USD for `us`, GBP for `uk`, CAD for `ca`.
+9. **Readable output.**
+   - **Dates:** "Dec 13, 2026" for `us` and `ca`, "13 Dec 2026" for `uk`. Never `2026-12-13`.
+   - **Reports:** refer to a SparkToro report by its name and the date it was created. Its ID appears
+     in one place only, the last row of the audience digest, so another skill can reuse the report.
+   - **Tables:** when items share the same fields, use a table. Never put content in a code block,
+     except CSV data.
 
 ## Before you start
 
@@ -224,8 +230,8 @@ Look up current benchmarks to confirm these.
 
 ## 9. Output: a plan document
 
-Title it "[Product]: [Budget, in the market's currency] [Goal] Plan". Under the title, give the as-of date, the business
-profile, the mode and the report IDs. Then these sections:
+Title it "[Product]: [Budget, in the market's currency] [Goal] Plan". Under the title, put one
+short line: the date, the market and the business profile. Then these sections:
 
 1. **Summary:**
    - the recommendation in one sentence
@@ -240,10 +246,10 @@ profile, the mode and the report IDs. Then these sections:
 3. **Budget allocation:** a table with columns Channel, Budget (and %), What it buys, and Cost basis
    (with the cited link).
 4. **Channel shortlist:**
-   - named targets, each with its SparkToro evidence (creators with average views, last upload and
-     estimated cost)
+   - a table of named targets, each with its SparkToro evidence (creators with average views, last
+     upload and estimated cost)
    - a "left out and why" list
-5. **Messaging:** segment, evidence, angle, draft hook.
+5. **Messaging:** a table of segment, evidence, angle and draft hook.
 6. **Measurement and timeline.**
 7. **What to verify before spending:**
    - real quotes
@@ -261,6 +267,8 @@ Otherwise, put that question at the top of the summary.
 ## 10. Self-check before delivering
 
 - [ ] No addresses or personal details copied; the currency matches the market.
+- [ ] Dates are written for the reader ("Dec 13, 2026"). Report IDs appear only in the audience digest.
+- [ ] Repeated fields are in tables, the digest is a table, and only CSV data is in a code block.
 - [ ] Wrong-side-of-market results, category peers and competitors are flagged and kept out of
       recommendations.
 - [ ] Every price shows its date. Anything over 24 months old is marked outdated.
@@ -275,7 +283,7 @@ Otherwise, put that question at the top of the summary.
       regulated categories.
 - [ ] No more than 2 new reports were created (1 on the Spark plan); further audiences are listed as
       next steps.
-- [ ] Report IDs and the pull date are included.
+- [ ] The audience digest is included.
 
 ## Example (abridged allocation row)
 

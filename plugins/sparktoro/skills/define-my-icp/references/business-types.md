@@ -1,6 +1,6 @@
 # Adapting to the business (shared by every SparkToro skill)
 
-*Version 1.4 · 2026-12-01*
+*Version 1.5 · 2026-12-14*
 
 At preflight, match the business to one or more profiles below. Apply the adjustments in every later
 step, and name the profile in the deliverable and in the audience digest. Many businesses match two

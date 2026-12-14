@@ -10,7 +10,7 @@ newsletters and blogs, podcasts, YouTube channels and social creators, ranked by
 audience pays attention to each. Every row has a public contact path, a recent relevant piece and a
 pitch angle.
 
-*Version 1.4 · 2026-12-01*
+*Version 1.5 · 2026-12-14*
 
 ## Critical rules (always apply)
 
@@ -27,8 +27,8 @@ pitch angle.
 4. **Contacts:** record only details published for business use. Never guess or construct email
    addresses, and never profile private individuals. Follow anti-spam and privacy law for cold email
    (CAN-SPAM, CASL, UK GDPR and PECR).
-5. **Show the evidence.** Every row cites its SparkToro affinity or rank. Put the report ID and the pull
-   date in the deliverable.
+5. **Show the evidence.** Every row cites its SparkToro affinity or rank. Include the
+   audience digest in the pitch-template document.
 6. **Pull without stopping to ask.** Running this skill counts as the user naming the SparkToro
    sections below.
 7. **No audiences of minors.** Build the audience around adult buyers if the product is used by
@@ -39,6 +39,12 @@ pitch angle.
    - An existing report built around minors is used for its source lists only, never its
      demographics.
    - Use the market's currency: USD for `us`, GBP for `uk`, CAD for `ca`.
+9. **Readable output.**
+   - **Dates:** "Dec 13, 2026" for `us` and `ca`, "13 Dec 2026" for `uk`. Never `2026-12-13`.
+   - **Reports:** refer to a SparkToro report by its name and the date it was created. Its ID appears
+     in one place only, the last row of the audience digest, so another skill can reuse the report.
+   - **Tables:** when items share the same fields, use a table. Never put content in a code block,
+     except CSV data.
 
 ## Before you start
 
@@ -178,7 +184,7 @@ Columns, in order:
 13. The ask
 14. Status (left blank)
 
-Sort by tier, then by score. In a notes area, add the report ID, the prompt, the pull date, the
+Sort by tier, then by score. In a notes area, add the report's name and date, the prompt, the
 business profile, the platform gaps, and the anti-spam reminder.
 
 ### 8b. A pitch-template document
@@ -192,6 +198,8 @@ business profile, the platform gaps, and the anti-spam reminder.
 ## 9. Self-check before delivering
 
 - [ ] No addresses or personal details copied; the currency matches the market.
+- [ ] Dates are written for the reader ("Dec 13, 2026"). Report IDs appear only in the audience digest.
+- [ ] Repeated fields are in tables, the digest is a table, and only CSV data is in a code block.
 - [ ] Wrong-side-of-market results, category peers and competitors are flagged and kept out of
       recommendations.
 - [ ] Every price shows its date. Anything over 24 months old is marked outdated.
@@ -201,7 +209,7 @@ business profile, the platform gaps, and the anti-spam reminder.
 - [ ] Duplicates are merged; inactive, platform and competitor entries are removed; official channels
       are tagged.
 - [ ] Platform gaps are noted, and no creator names were invented.
-- [ ] Every row cites its SparkToro evidence; the report ID and pull date are included.
+- [ ] Every row cites its SparkToro evidence; the audience digest is included.
 
 ## Example (abridged row)
 

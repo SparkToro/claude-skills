@@ -1,6 +1,6 @@
 # SparkToro data guide (shared by every SparkToro skill)
 
-*Version 1.4 · 2026-12-01*
+*Version 1.5 · 2026-12-14*
 
 Read this once per session, before your first SparkToro call. It explains how the tools behave, how to
 pull data efficiently, which quirks to correct for, and how to adapt each step to the assistant you're
@@ -210,6 +210,26 @@ alternative, then record "not verified" and move on. Never loop on a blocked pag
   built-in browser), that's a legitimate way to read a page the fetch tool can't reach.
 - **Last resort:** ask the user to paste the page.
 
+### Formatting the deliverable
+
+People read and share these documents, so write for them, not for another tool.
+
+- **Dates:** "Dec 13, 2026" for `us` and `ca`, "13 Dec 2026" for `uk`. Never `2026-12-13`. In a
+  spreadsheet, enter a real date and format the cell the same way. The date under the title is the day
+  you deliver the document; the day the data was pulled goes in the digest.
+- **Reports:** use the report's name and the date it was created (both are in `list_reports`). The
+  report ID is a backend identifier that users don't see in SparkToro, so it appears only in the last
+  row of the audience digest. Never put it in a title, header line, summary or chat reply.
+- **Pick the form that fits the content:**
+  - items that share the same fields (sources, networks, phrases, segments, costs): a table
+  - label and value pairs (an ICP card, the digest): a two-column table
+  - steps in order: a numbered list
+  - a conclusion or recommendation: a sentence or short paragraph
+- **No code blocks,** except CSV data the user will copy out.
+- **Missing values:** write "not found" in a cell that should have a value. Leave out a row or column
+  that has none at all. AI prompts have no affinity score, so leave that cell as "unranked".
+- **Keep table cells short.** Move anything longer than about two sentences under the table.
+
 ## 7. Sources, contacts and privacy
 
 - **Open the page** you take a price, date, rule or contact path from. A search snippet is not a
@@ -228,24 +248,30 @@ alternative, then record "not verified" and move on. Never loop on a blocked pag
 
 ## 8. Audience digest (handoff between skills)
 
-Whenever a skill finishes pulling a report, put this block in its deliverable. Other skills can reuse
-it instead of pulling the same data again.
+Whenever a skill finishes pulling a report, put this table in its deliverable. Other skills can reuse
+it instead of pulling the same data again. Write it as a real table, never as a code block. Leave out
+rows with no data.
 
-```
-SPARKTORO AUDIENCE DIGEST
-Report: <report_id> · <location> · pulled <YYYY-MM-DD>
-Prompt: "<audience prompt>"
-Business profile: <profile from business-types.md>
-Who: <3-4 demographic facts that passed cleaning>
-Networks over-index: <network +x%, ...> · under-index: <...>
-Top websites: <5 domains with affinity>
-Top podcasts: <5> · Top YouTube: <5, active only> · Top subreddits: <5 with affinity>
-Top social: <5 accounts>
-Language: <8-10 phrases; note if bio keywords failed the noise check>
-Search/AI intents: <3-5 clusters>
-Trusted brands: <5, if pulled>
-TAM: <figure, growth> (rationale: <one line>)
-```
+| Audience digest | |
+| --- | --- |
+| **Audience** | <report name>: "<audience prompt>" |
+| **Market** | <country, plus any region> |
+| **Data from** | <date pulled>, report created <date created> |
+| **Business profile** | <profile from business-types.md> |
+| **Who they are** | <3–4 demographic facts that passed cleaning> |
+| **Networks** | Over-index: <network +x%, ...>. Under-index: <...> |
+| **Top websites** | <5 domains with affinity> |
+| **Top podcasts** | <5> |
+| **Top YouTube channels** | <5, active only> |
+| **Top subreddits** | <5 with affinity> |
+| **Top social accounts** | <5> |
+| **Their words** | <8–10 phrases; note if bio keywords failed the noise check> |
+| **What they search and ask AI** | <3–5 clusters> |
+| **Trusted brands** | <5, if pulled> |
+| **Market size** | <figure, growth> (rationale: <one line>) |
+| **Report ID** | <report_id> (lets another SparkToro skill reuse this report) |
+
+Older deliverables may have the digest as a text block. Read those the same way.
 
 A digest less than 30 days old can stand in for re-pulling those sections. Pull fresh only for the
 sections the new skill needs beyond the digest.

@@ -12,7 +12,7 @@ attention, which brands they trust, and how big the market is.
 The output includes an **audience digest**. The other SparkToro skills can reuse it without pulling the
 same data again, so this is the best first run for any new client.
 
-*Version 1.4 · 2026-12-01*
+*Version 1.5 · 2026-12-14*
 
 ## Critical rules (always apply)
 
@@ -29,8 +29,8 @@ same data again, so this is the best first run for any new client.
 3. **Never invent** a number, rate, date, contact or source. Write "not found" or "verify" instead.
 4. **Contacts:** record only details published for business use. Never guess or construct email
    addresses, and never profile private individuals.
-5. **Show the evidence.** Cite the SparkToro section and value behind every claim. Put the report IDs
-   and the pull date in the deliverable.
+5. **Show the evidence.** Cite the SparkToro section and value behind every claim, and
+   include the audience digest.
 6. **Pull without stopping to ask.** Running this skill counts as the user naming the SparkToro
    sections below, so pull those (and no others) without waiting for direction.
 7. **No audiences of minors.** For products used by under-18s, build the audience around the adult
@@ -41,6 +41,12 @@ same data again, so this is the best first run for any new client.
    - An existing report built around minors is used for its source lists only, never its
      demographics.
    - Use the market's currency: USD for `us`, GBP for `uk`, CAD for `ca`.
+9. **Readable output.**
+   - **Dates:** "Dec 13, 2026" for `us` and `ca`, "13 Dec 2026" for `uk`. Never `2026-12-13`.
+   - **Reports:** refer to a SparkToro report by its name and the date it was created. Its ID appears
+     in one place only, the last row of the audience digest, so another skill can reuse the report.
+   - **Tables:** when items share the same fields, use a table. Never put content in a code block,
+     except CSV data.
 
 ## Before you start
 
@@ -163,25 +169,29 @@ Keep the evidence for every claim.
 
 ## 6. Output: an ICP document
 
-Title it "[Client or product]: Ideal Customer Profile". Under the title, give the as-of date, the
-business profile, the report ID(s) and the audience prompt. Then these sections:
+Title it "[Client or product]: Ideal Customer Profile". Under the title, put one short line: the date,
+the market and the business profile.
+Then these sections:
 
 1. **ICP in one paragraph.**
-2. **ICP card:** 8–10 pasteable lines covering who, roles or life stage, pains, their words, top 3
-   channels, top 3 sources, trusted brands, market size and the report ID.
+2. **ICP card:** a two-column table of 8–10 short rows covering who, roles or life stage, pains, their
+   words, top 3 channels, top 3 sources, trusted brands and market size.
 3. **Who they are:** a table of cleaned fields only.
-4. **Their words:** phrase, source, affinity.
-5. **Jobs to be done and pain points.**
-6. **Where to reach them:** a networks table with the index for each, then the top sources by type.
+4. **Their words:** a table of phrase, source and affinity.
+5. **Jobs to be done and pain points:** a table of job, pain, and evidence in their words.
+6. **Where to reach them:** a networks table with the index for each, then a table of the top sources
+   by type.
 7. **Brands and tools they trust** (Full mode).
 8. **Market size,** with its rationale.
 9. **Sub-segments and who it's not.**
 10. **Open questions:** what to confirm with real customers.
-11. **Audience digest:** the block from the data guide, section 8.
+11. **Audience digest:** the table from the data guide, section 8.
 
 ## 7. Self-check before delivering
 
 - [ ] No addresses or personal details copied; the currency matches the market.
+- [ ] Dates are written for the reader ("Dec 13, 2026"). Report IDs appear only in the audience digest.
+- [ ] Repeated fields are in tables, the digest is a table, and only CSV data is in a code block.
 - [ ] Wrong-side-of-market results, category peers and competitors are flagged and kept out of
       recommendations.
 - [ ] Every price shows its date. Anything over 24 months old is marked outdated.
@@ -193,21 +203,20 @@ business profile, the report ID(s) and the audience prompt. Then these sections:
 - [ ] Inactive and official YouTube channels are removed or tagged; duplicates are merged.
 - [ ] The business profile is applied. A market outside the US, Canada and UK is flagged. There's one
       ICP per side for a two-sided business.
-- [ ] Report IDs, prompt, pull date and the audience digest are included.
+- [ ] The audience digest is included, with the prompt, the report date and the report ID.
 
 ## Example (abridged ICP card)
 
-```
-ICP: Marketing directors and agency owners at 50-500 person B2B firms who commission audience research
-Roles: Marketing Director 18%, Agency Owner/Founder 14%, Head of Content 9% (get_demographics)
-Pains: proving channel ROI; finding where buyers actually are (get_prompts, get_search_keywords)
-Their words: "audience research", "zero-click", "dark social", "brand visibility" (search + bios)
-Channels: LinkedIn +41%, X +22%, YouTube +6% vs US average (get_networks)
-Top sources: Marketing Brew (aff 81), Everyone Hates Marketers pod (rank 2), r/marketing (aff 88)
-Trusted brands: HubSpot, Semrush, Canva (get_brands)
-Market: ~410K people, +6% YoY (get_tam; rationale: BLS marketing manager counts x B2B share)
-Report: ab12cd34ef56 · us · 2026-11-19
-```
+| ICP card | |
+| --- | --- |
+| **Who** | Marketing directors and agency owners at 50–500 person B2B firms who commission audience research |
+| **Roles** | Marketing Director 18%, Agency Owner/Founder 14%, Head of Content 9% (demographics) |
+| **Pains** | Proving channel ROI; finding where buyers actually are (AI prompts, search keywords) |
+| **Their words** | "audience research", "zero-click", "dark social", "brand visibility" (search, bios) |
+| **Channels** | LinkedIn +41%, X +22%, YouTube +6% vs. US average (networks) |
+| **Top sources** | Marketing Brew (affinity 81), Everyone Hates Marketers (podcast, rank 2), r/marketing (affinity 88) |
+| **Trusted brands** | HubSpot, Semrush, Canva (brands) |
+| **Market** | ~410K people, +6% year over year (TAM; rationale: BLS marketing manager counts × B2B share) |
 
 (The values are illustrative of the format, not real data.)
 

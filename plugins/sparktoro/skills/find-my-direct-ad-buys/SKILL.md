@@ -16,7 +16,7 @@ This skill:
 3. Researches published advertising options and prices.
 4. Lays them out side by side with a recommended starting set.
 
-*Version 1.4 · 2026-12-01*
+*Version 1.5 · 2026-12-14*
 
 ## Critical rules (always apply)
 
@@ -33,7 +33,7 @@ This skill:
 4. **Contacts:** record only advertising contacts published by the seller. Never guess email
    addresses.
 5. **Show the evidence.** Every row cites its SparkToro affinity or rank. Prices cite the page they
-   came from, with its date. Put the report ID and pull date in the deliverable.
+   came from, with its date. Include the audience digest in the summary document.
 6. **Pull without stopping to ask.** Running this skill counts as the user naming the SparkToro
    sections below.
 7. **No audiences of minors.** Build the audience around adult buyers if the product is used by
@@ -44,6 +44,12 @@ This skill:
    - An existing report built around minors is used for its source lists only, never its
      demographics.
    - Use the market's currency: USD for `us`, GBP for `uk`, CAD for `ca`.
+9. **Readable output.**
+   - **Dates:** "Dec 13, 2026" for `us` and `ca`, "13 Dec 2026" for `uk`. Never `2026-12-13`.
+   - **Reports:** refer to a SparkToro report by its name and the date it was created. Its ID appears
+     in one place only, the last row of the audience digest, so another skill can reuse the report.
+   - **Tables:** when items share the same fields, use a table. Never put content in a code block,
+     except CSV data.
 
 ## Before you start
 
@@ -199,7 +205,7 @@ Columns, in order:
 14. Contact
 15. Notes
 
-In a notes area, add the report ID, the pull date, the business profile, and the "reachable
+In a notes area, add the report's name and date, the business profile, and the "reachable
 programmatically" list for the paid-media team.
 
 ### 8b. A one-page summary document
@@ -214,6 +220,8 @@ programmatically" list for the paid-media team.
 ## 9. Self-check before delivering
 
 - [ ] No addresses or personal details copied; the currency matches the market.
+- [ ] Dates are written for the reader ("Dec 13, 2026"). Report IDs appear only in the audience digest.
+- [ ] Repeated fields are in tables, the digest is a table, and only CSV data is in a code block.
 - [ ] Wrong-side-of-market results, category peers and competitors are flagged and kept out of
       recommendations.
 - [ ] Every price shows its date. Anything over 24 months old is marked outdated.
@@ -225,7 +233,7 @@ programmatically" list for the paid-media team.
 - [ ] Ad platforms, giant sites, inactive and official sources are excluded; the ads.txt results are
       noted.
 - [ ] Category restrictions are checked for regulated profiles.
-- [ ] The report ID and pull date are included.
+- [ ] The audience digest is included.
 
 ## Example (abridged row)
 

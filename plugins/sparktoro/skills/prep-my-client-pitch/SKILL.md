@@ -11,7 +11,7 @@ know, and by tying it to what the agency would do about it.
 This skill researches the prospect's audience, finds the 3–5 findings most likely to land, and formats
 them so they paste straight into a deck.
 
-*Version 1.4 · 2026-12-01*
+*Version 1.5 · 2026-12-14*
 
 ## Critical rules (always apply)
 
@@ -28,8 +28,8 @@ them so they paste straight into a deck.
    opened page.
 4. **Research the company and its market, not individuals.** Don't profile named people at the
    prospect.
-5. **Show the evidence.** Every slide carries a source line. The appendix lists the report IDs and the
-   pull date.
+5. **Show the evidence.** Every slide carries a source line. The appendix includes the
+   audience digest.
 6. **Pull without stopping to ask.** Running this skill counts as the user naming the SparkToro
    sections below.
 7. **No audiences of minors.** If the prospect sells to under-18s, build the audience around parents or
@@ -40,6 +40,12 @@ them so they paste straight into a deck.
    - An existing report built around minors is used for its source lists only, never its
      demographics.
    - Use the market's currency: USD for `us`, GBP for `uk`, CAD for `ca`.
+9. **Readable output.**
+   - **Dates:** "Dec 13, 2026" for `us` and `ca`, "13 Dec 2026" for `uk`. Never `2026-12-13`.
+   - **Reports:** refer to a SparkToro report by its name and the date it was created. Its ID appears
+     in one place only, the last row of the audience digest, so another skill can reuse the report.
+   - **Tables:** when items share the same fields, use a table. Never put content in a code block,
+     except CSV data.
 
 ## Before you start
 
@@ -170,31 +176,34 @@ Write a document titled "[Prospect]: Audience Insights for [Agency] Pitch".
 4. How you compare with [competitor] (Full mode)
 5. What we'd do first: 3 quick wins, each tied to a service and an insight
 
-Each block has the same parts, so it pastes cleanly:
+Each block is a heading (the slide title: max 10 words, states the finding) followed by a two-column table,
+so it pastes cleanly:
 
-```
-SLIDE TITLE: (max 10 words, states the finding)
-KEY NUMBERS: 2-3 bullets, each with a number and its SparkToro section
-SO WHAT: one sentence tied to the agency's service
-CHART: chart type + data table (label, value)
-SPEAKER NOTE: 2-3 sentences, including how to handle pushback
-SOURCE LINE: "Source: SparkToro audience research, [month year]"
-```
+| Part | What goes in it |
+| --- | --- |
+| **Key numbers** | 2–3 points, each with a number and its SparkToro section |
+| **So what** | One sentence tied to the agency's service |
+| **Chart** | The chart type. Put its data in a small table (label, value) under the block |
+| **Speaker note** | 2–3 sentences, including how to handle pushback |
+| **Source line** | "Source: SparkToro audience research, [month year]" |
 
 **Part B: chart data.** Each chart's data as a CSV block.
 
 **Part C: appendix.**
 
-- the method: prompt(s), report IDs, pull date, business profile
+- the method: prompt(s), report names and dates, business profile
 - the full channel and source tables
 - the insights that didn't make the cut, as backup slides
-- the audience digest
+- the audience digest, plus one row for a competitor's report: company, prompt, the date it was created
+  and its report ID
 
 If your assistant can make slides, offer to build the deck from Part A after the user reviews it.
 
 ## 8. Self-check before delivering
 
 - [ ] No addresses or personal details copied; the currency matches the market.
+- [ ] Dates are written for the reader ("Dec 13, 2026"). Report IDs appear only in the audience digest.
+- [ ] Repeated fields are in tables, the digest is a table, and only CSV data is in a code block.
 - [ ] Wrong-side-of-market results, category peers and competitors are flagged and kept out of
       recommendations.
 - [ ] Every price shows its date. Anything over 24 months old is marked outdated.
@@ -204,20 +213,26 @@ If your assistant can make slides, offer to build the deck from Part A after the
 - [ ] Every insight passes all four tests and maps to a pitched service.
 - [ ] Demographics are cleaned. Any proxy-country data is labeled on the slide itself.
 - [ ] Chart CSVs match the numbers on the slides.
-- [ ] Report IDs and the pull date are in the appendix. No named individuals at the prospect are
+- [ ] The audience digest is in the appendix. No named individuals at the prospect are
       profiled.
 
 ## Example (abridged block)
 
-```
-SLIDE TITLE: Your buyers listen to 3 podcasts you've never been on
-KEY NUMBERS: - 3 of their top 10 podcasts are hosted by practitioners (get_podcasts rank 1, 3, 6)
-             - LinkedIn under-indexes 31% vs. US average (get_networks)
-SO WHAT: A founder guest tour reaches them where competitors aren't, which is our PR offer.
-CHART: bar | Podcast,Rank | Show A,1 | Show B,3 | Show C,6
-SPEAKER NOTE: Expect "we tried podcasts". The difference is these 3, chosen by audience data.
-SOURCE LINE: Source: SparkToro audience research, Nov 2026
-```
+**Your buyers listen to 3 podcasts you've never been on**
+
+| Part | |
+| --- | --- |
+| **Key numbers** | 3 of their top 10 podcasts are hosted by practitioners (podcasts, ranks 1, 3 and 6). LinkedIn under-indexes 31% vs. the US average (networks). |
+| **So what** | A founder guest tour reaches them where competitors aren't, which is our PR offer. |
+| **Chart** | Bar chart of podcast rank |
+| **Speaker note** | Expect "we tried podcasts". The difference is these 3, chosen by audience data. |
+| **Source line** | Source: SparkToro audience research, Nov 2026 |
+
+| Podcast | Rank |
+| --- | --- |
+| Show A | 1 |
+| Show B | 3 |
+| Show C | 6 |
 
 (The values are illustrative of the format.)
 
