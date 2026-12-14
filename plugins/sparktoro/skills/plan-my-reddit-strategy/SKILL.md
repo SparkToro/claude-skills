@@ -9,7 +9,7 @@ Pick the subreddits worth a brand's time, learn each one's written rules and unw
 the marketer content ideas and a 30-day plan built on their real expertise. The goal is participation
 that earns trust, not posts that get removed.
 
-*Version 1.4 · 2026-12-01*
+*Version 1.5 · 2026-12-14*
 
 ## Critical rules (always apply)
 
@@ -17,6 +17,8 @@ that earns trust, not posts that get removed.
    conversation. State the cost first. Unattended runs (a scheduled task, a "don't ask me" instruction, or no way to get a reply this turn) use existing reports only.
    - **Slow is not failed.** A report still processing keeps its `report_id`; never create another
      because one is slow. Only a `failed` status justifies a retry, and that still needs a yes.
+   - **Check older reports too.** If no report on the first `list_reports` page fits, page with `scroll`
+     until one does or `scroll` is null. Only then propose a new one.
    - **One replacement per audience, at most.** If the replacement still doesn't fit, use the better
      report, flag the issue, and continue.
 2. **Coverage is US, Canada and UK only.** For other markets, say so. Reddit is global, but SparkToro's
@@ -25,8 +27,8 @@ that earns trust, not posts that get removed.
    verified".
 4. **Never recommend** vote manipulation, buying accounts, using several accounts to boost a post,
    undisclosed brand posting, or asking for upvotes.
-5. **Show the evidence.** Cite SparkToro affinity and members for every subreddit. Put the report ID
-   and the pull date in the deliverable.
+5. **Show the evidence.** Cite SparkToro affinity and members for every subreddit. Include the
+   audience digest.
 6. **Pull without stopping to ask.** Running this skill counts as the user naming the SparkToro
    sections below.
 7. **No audiences of minors.** Don't plan participation aimed at under-18 communities.
@@ -36,6 +38,12 @@ that earns trust, not posts that get removed.
    - An existing report built around minors is used for its source lists only, never its
      demographics.
    - Use the market's currency: USD for `us`, GBP for `uk`, CAD for `ca`.
+9. **Readable output.**
+   - **Dates:** "Dec 13, 2026" for `us` and `ca`, "13 Dec 2026" for `uk`. Never `2026-12-13`.
+   - **Reports:** refer to a SparkToro report by its name and the date it was created. Its ID appears
+     in one place only, the last row of the audience digest, so another skill can reuse the report.
+   - **Tables:** when items share the same fields, use a table. Never put content in a code block,
+     except CSV data.
 
 ## Before you start
 
@@ -178,16 +186,16 @@ budget into what it buys. Don't forecast results.
 
 ## 9. Output: a Reddit playbook document
 
-Title it "[Brand]: Reddit Playbook". Under the title, give the as-of date, the business profile, the
-mode and the report ID. Then these sections:
+Title it "[Brand]: Reddit Playbook". Under the title, put one short line: the date, the market
+and the business profile. Then these sections:
 
 1. **Summary:** the shortlist, the rule that matters most, and the first action this week.
-2. **Subreddit scorecard:** subreddit, members, affinity, the five scores, decision, and the
+2. **Subreddit scorecard:** a table of subreddit, members, affinity, the five scores, decision, and the
    self-promotion policy.
-3. **Rules digest:** per subreddit, with the rules' source (fetched, searched or pasted) and the date
+3. **Rules digest:** a table with one row per subreddit, with the rules' source (fetched, searched or pasted) and the date
    checked.
 4. **What works there.**
-5. **Content ideas.**
+5. **Content ideas:** a table per subreddit of working title, format, value, brand mention and risk.
 6. **30-day plan** (Full mode).
 7. **Red flags and recovery:** if a post is removed, message the mods politely and never repost.
 8. **Optional: Reddit Ads,** with cited costs.
@@ -196,6 +204,8 @@ mode and the report ID. Then these sections:
 ## 10. Self-check before delivering
 
 - [ ] No addresses or personal details copied; the currency matches the market.
+- [ ] Dates are written for the reader ("Dec 13, 2026"). Report IDs appear only in the audience digest.
+- [ ] Repeated fields are in tables, the digest is a table, and only CSV data is in a code block.
 - [ ] Wrong-side-of-market results, category peers and competitors are flagged and kept out of
       recommendations.
 - [ ] Every price shows its date. Anything over 24 months old is marked outdated.
@@ -207,7 +217,7 @@ mode and the report ID. Then these sections:
 - [ ] Industry-insider and off-domain subreddits are excluded for consumer targets.
 - [ ] Every content idea is labeled a draft, and none needs a link to give value.
 - [ ] Ad costs are cited, and no results are forecast.
-- [ ] The report ID and pull date are included.
+- [ ] The audience digest is included.
 
 ## Example (abridged scorecard row)
 

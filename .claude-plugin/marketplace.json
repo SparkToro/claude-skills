@@ -12,7 +12,7 @@
       "name": "sparktoro",
       "source": "./plugins/sparktoro",
       "description": "Audience research and marketing skills plus the SparkToro connector: ICPs, competitor analysis, outreach lists, Reddit strategy, direct ad buys, client pitches and budget plans built on SparkToro audience data.",
-      "version": "0.2.0",
+      "version": "0.2.1",
       "homepage": "https://sparktoro.com/mcp",
       "category": "marketing",
       "keywords": [

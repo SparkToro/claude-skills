@@ -3,6 +3,19 @@
 Plugin releases use the `v0.x.0` tags. The marketing skills also carry their own version line at the
 top of each `SKILL.md` and shared reference file.
 
+## Plugin 0.2.1 (marketing skills 1.5) · 2026-12-14
+
+Easier-to-read deliverables, from tester feedback:
+
+- **Dates** are written for the reader ("Dec 13, 2026", or "13 Dec 2026" in the UK), not `2026-12-13`.
+- **Report IDs** no longer appear in titles, header lines or sheet notes. Reports are named by title
+  and date. The ID is kept only in the last row of the audience digest, where another skill can use it
+  to reuse the report.
+- **Tables instead of text blocks.** The audience digest, ICP card and pitch slide blocks are now
+  tables, and lists with repeated fields (phrases, messaging, rules, content ideas) are too.
+- **Older reports are found and reused.** Skills page through every `list_reports` page before
+  proposing a new report, instead of checking only the newest 50.
+
 ## Plugin 0.2.0 (marketing skills 1.4) · 2026-12-01
 
 Adds seven marketing skills to the `sparktoro` plugin: `define-my-icp`, `analyze-my-competitors`,

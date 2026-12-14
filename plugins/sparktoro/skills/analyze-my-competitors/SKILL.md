@@ -13,7 +13,7 @@ Compare a client with 1–5 competitors on two levels:
 
 The output is a side-by-side matrix and a short list of opportunities the client's rivals are missing.
 
-*Version 1.4 · 2026-12-01*
+*Version 1.5 · 2026-12-14*
 
 ## Critical rules (always apply)
 
@@ -22,6 +22,8 @@ The output is a side-by-side matrix and a short list of opportunities the client
    Unattended runs (a scheduled task, a "don't ask me" instruction, or no way to get a reply this turn) use existing reports only, unless the user approved new ones in advance.
    - **Slow is not failed.** A report still processing keeps its `report_id`; never create another
      because one is slow. Only a `failed` status justifies a retry, and that still needs a yes.
+   - **Check older reports too.** If no report on the first `list_reports` page fits, page with `scroll`
+     until one does or `scroll` is null. Only then propose a new one.
    - **One replacement per audience, at most.** If the replacement still doesn't fit, use the better
      report, flag the issue, and continue.
 2. **Coverage is US, Canada and UK only.** For any other market, say so at the start. Offer clearly
@@ -30,8 +32,8 @@ The output is a side-by-side matrix and a short list of opportunities the client
 3. **Never invent** a number, rate, date, contact or source. Write "not found" or "verify" instead.
 4. **Contacts:** record only details published for business use. Never guess email addresses, and
    never profile private individuals.
-5. **Show the evidence.** Cite the SparkToro section and value behind every finding. Put all report IDs
-   and the pull date in the deliverable.
+5. **Show the evidence.** Cite the SparkToro section and value behind every finding, and
+   include the audience digest.
 6. **Pull without stopping to ask.** Running this skill counts as the user naming the SparkToro
    sections below.
 7. **No audiences of minors.** Build the audience around adult buyers if the product is used by
@@ -42,6 +44,12 @@ The output is a side-by-side matrix and a short list of opportunities the client
    - An existing report built around minors is used for its source lists only, never its
      demographics.
    - Use the market's currency: USD for `us`, GBP for `uk`, CAD for `ca`.
+9. **Readable output.**
+   - **Dates:** "Dec 13, 2026" for `us` and `ca`, "13 Dec 2026" for `uk`. Never `2026-12-13`.
+   - **Reports:** refer to a SparkToro report by its name and the date it was created. Its ID appears
+     in one place only, the last row of the audience digest, so another skill can reuse the report.
+   - **Tables:** when items share the same fields, use a table. Never put content in a code block,
+     except CSV data.
 
 ## Before you start
 
@@ -178,8 +186,9 @@ appearing on outlets and shows the client's audience over-indexes on?
 
 ## 7. Output: a competitive analysis document
 
-Title it "[Client]: Competitive Analysis". Under the title, give the as-of date, the business profile,
-the mode, and each report ID with its company and prompt. Then these sections:
+Title it "[Client]: Competitive Analysis". Under the title, put one short line: the date,
+the market and the business profile.
+Then these sections:
 
 1. **Summary:** 3 sentences covering the closest competitor by attention overlap, the biggest gap and
    the best opportunity.
@@ -195,17 +204,20 @@ the mode, and each report ID with its company and prompt. Then these sections:
 4. **Where competitors reach and the client doesn't:** source, type, affinity in each audience, which
    competitors, trend, and how to get there (pitch, sponsor, guest or advertise).
 5. **The client's moat.**
-6. **Channel mix.**
-7. **Language and intent gaps.**
-8. **Earned footprint.**
+6. **Channel mix:** a table of networks by company, with `change` in each cell.
+7. **Language and intent gaps:** a table of term, who it's high for, and affinity.
+8. **Earned footprint:** a table of company, outlet or show, date and link.
 9. **Opportunities:** 5 numbered actions. Each cites its evidence and names the skill that can carry
    it out next.
-10. **Audience digest for the client's report.**
+10. **Audience digest for the client's report.** Add one row per competitor report: company, prompt, the
+    date it was created and its report ID.
 11. **Sources:** the pages opened, with dates.
 
 ## 8. Self-check before delivering
 
 - [ ] No addresses or personal details copied; the currency matches the market.
+- [ ] Dates are written for the reader ("Dec 13, 2026"). Report IDs appear only in the audience digest.
+- [ ] Repeated fields are in tables, the digest is a table, and only CSV data is in a code block.
 - [ ] Wrong-side-of-market results, category peers and competitors are flagged and kept out of
       recommendations.
 - [ ] Every price shows its date. Anything over 24 months old is marked outdated.
@@ -217,7 +229,7 @@ the mode, and each report ID with its company and prompt. Then these sections:
       correct.
 - [ ] Duplicates are merged; inactive and official channels are handled.
 - [ ] Every positioning fact comes from an opened page, with its date; prices are not guessed.
-- [ ] Every finding names its SparkToro evidence; all report IDs and the pull date are included.
+- [ ] Every finding names its SparkToro evidence; every report is in the digest.
 
 ## Example (abridged overlap row)
 
