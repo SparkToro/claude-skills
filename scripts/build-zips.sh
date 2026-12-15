@@ -18,6 +18,12 @@ for skill in "$root"/plugins/*/skills/*/; do
   echo "built dist/$name.zip"
 done
 
-# Bundle: every skill folder side by side.
-(cd "$root"/plugins/sparktoro/skills && zip -qr "$out/sparktoro-skills-all.zip" . -x "${exclude[@]}")
-echo "built dist/sparktoro-skills-all.zip"
+# Bundle: the marketing skills only (the ones that carry the shared data guide), side by side.
+# audience-research stays out: it's the Claude Code plugin's general helper, and it still gets its
+# own zip above.
+bundle=()
+for skill in "$root"/plugins/sparktoro/skills/*/; do
+  [[ -f "$skill/references/sparktoro-data-guide.md" ]] && bundle+=("$(basename "$skill")")
+done
+(cd "$root"/plugins/sparktoro/skills && zip -qr "$out/sparktoro-skills-all.zip" "${bundle[@]}" -x "${exclude[@]}")
+echo "built dist/sparktoro-skills-all.zip (${#bundle[@]} skills: ${bundle[*]})"

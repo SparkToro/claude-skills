@@ -3,6 +3,11 @@
 Plugin releases use the `v0.x.0` tags. The marketing skills also carry their own version line at the
 top of each `SKILL.md` and shared reference file.
 
+## Plugin 0.2.2 · 2026-12-15
+
+- `sparktoro-skills-all.zip` holds only the seven marketing skills. `audience-research` stays in the
+  Claude Code plugin and keeps its own zip. No skill changes.
+
 ## Plugin 0.2.1 (marketing skills 1.5) · 2026-12-14
 
 Easier-to-read deliverables, from tester feedback:

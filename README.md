@@ -47,7 +47,7 @@ To get updates: `/plugin marketplace update sparktoro`
 ### Claude.ai and Claude Desktop
 
 1. Connect SparkToro: https://sparktoro.com/mcp
-2. Download the skill zips from the [latest release](https://github.com/SparkToro/claude-skills/releases/latest), one per skill or `sparktoro-skills-all.zip` for all of them.
+2. Download the skill zips from the [latest release](https://github.com/SparkToro/claude-skills/releases/latest), one per skill or `sparktoro-skills-all.zip` for the seven marketing skills.
 3. In Claude, go to **Settings > Capabilities > Skills** and upload each skill's zip.
 
 Uploaded skills don't update on their own. Download and upload again when a new release comes out.
