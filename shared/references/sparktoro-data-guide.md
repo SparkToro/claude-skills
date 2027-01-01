@@ -1,6 +1,6 @@
 # SparkToro data guide (shared by every SparkToro skill)
 
-*Version 1.5 · 2026-12-14*
+*Version 1.6 · 2027-01-01*
 
 Read this once per session, before your first SparkToro call. It explains how the tools behave, how to
 pull data efficiently, which quirks to correct for, and how to adapt each step to the assistant you're
@@ -153,6 +153,9 @@ replacement.
 ## 5. Cleaning the data
 
 - **Demographics:**
+  - SparkToro doesn't report marital status, children, homeownership or net worth. A prompt can
+    describe people that way, but never state those traits as measured results, and leave them out if
+    an older report or digest includes them.
   - **Never copy street addresses, PO boxes or other personal details.** The City field can contain
     them; in a test, about 30 address-like rows appeared at 0.1% each. Report geography as states and
     major metros only, and drop any row that looks like an address.

@@ -10,7 +10,7 @@ newsletters and blogs, podcasts, YouTube channels and social creators, ranked by
 audience pays attention to each. Every row has a public contact path, a recent relevant piece and a
 pitch angle.
 
-*Version 1.5 · 2026-12-14*
+*Version 1.6 · 2027-01-01*
 
 ## Critical rules (always apply)
 

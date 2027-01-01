@@ -8,7 +8,7 @@ description: Turn SparkToro audience research into a launch or campaign budget p
 Answer "We're launching X. Here's our audience research. Where should we spend our $N?" with a plan
 grounded in SparkToro data and real, cited costs.
 
-*Version 1.5 · 2026-12-14. Originally designed by Amanda at SparkToro; revised after test runs on B2B
+*Version 1.6 · 2027-01-01. Originally designed by Amanda at SparkToro; revised after test runs on B2B
 and games audiences.*
 
 ## Critical rules (always apply)
