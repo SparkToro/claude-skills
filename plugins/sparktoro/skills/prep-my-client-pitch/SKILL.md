@@ -11,7 +11,7 @@ know, and by tying it to what the agency would do about it.
 This skill researches the prospect's audience, finds the 3–5 findings most likely to land, and formats
 them so they paste straight into a deck.
 
-*Version 1.5 · 2026-12-14*
+*Version 1.6 · 2027-01-01*
 
 ## Critical rules (always apply)
 

@@ -13,7 +13,7 @@ Compare a client with 1–5 competitors on two levels:
 
 The output is a side-by-side matrix and a short list of opportunities the client's rivals are missing.
 
-*Version 1.5 · 2026-12-14*
+*Version 1.6 · 2027-01-01*
 
 ## Critical rules (always apply)
 

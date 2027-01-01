@@ -12,7 +12,7 @@ attention, which brands they trust, and how big the market is.
 The output includes an **audience digest**. The other SparkToro skills can reuse it without pulling the
 same data again, so this is the best first run for any new client.
 
-*Version 1.5 · 2026-12-14*
+*Version 1.6 · 2027-01-01*
 
 ## Critical rules (always apply)
 
@@ -151,7 +151,7 @@ Keep the evidence for every claim.
    - Merge duplicate sources that appear in several sections.
 2. **Who they are.**
    - B2B: the top 3 roles, the seniority mix, the top industries, the company-size mix.
-   - B2C: age and gender mix, life stage, income band.
+   - B2C: age and gender mix, education, salary band.
    - Both: the top regions if the market is regional.
 3. **Their words.** 10–15 phrases, each tagged with its source (bio, search or AI prompt).
 4. **Jobs to be done and pain points.** 3–5 clusters from search and AI prompts, each in the audience's
@@ -176,8 +176,8 @@ the market and the business profile.
 Then these sections:
 
 1. **ICP in one paragraph.**
-2. **ICP card:** a two-column table of 8–10 short rows covering who, roles or life stage, pains, their
-   words, top 3 channels, top 3 sources, trusted brands and market size.
+2. **ICP card:** a two-column table of 8–10 short rows covering who, roles (B2B) or age and
+   gender mix (B2C), pains, their words, top 3 channels, top 3 sources, trusted brands and market size.
 3. **Who they are:** a table of cleaned fields only.
 4. **Their words:** a table of phrase, source and affinity.
 5. **Jobs to be done and pain points:** a table of job, pain, and evidence in their words.

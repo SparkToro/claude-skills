@@ -9,7 +9,7 @@ Pick the subreddits worth a brand's time, learn each one's written rules and unw
 the marketer content ideas and a 30-day plan built on their real expertise. The goal is participation
 that earns trust, not posts that get removed.
 
-*Version 1.5 · 2026-12-14*
+*Version 1.6 · 2027-01-01*
 
 ## Critical rules (always apply)
 

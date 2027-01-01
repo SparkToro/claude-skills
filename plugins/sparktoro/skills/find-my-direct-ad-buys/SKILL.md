@@ -16,7 +16,7 @@ This skill:
 3. Researches published advertising options and prices.
 4. Lays them out side by side with a recommended starting set.
 
-*Version 1.5 · 2026-12-14*
+*Version 1.6 · 2027-01-01*
 
 ## Critical rules (always apply)
 

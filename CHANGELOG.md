@@ -3,6 +3,12 @@
 Plugin releases use the `v0.x.0` tags. The marketing skills also carry their own version line at the
 top of each `SKILL.md` and shared reference file.
 
+## Plugin 0.2.3 (marketing skills 1.6) · 2027-01-01
+
+- **Demographics:** SparkToro no longer reports marital status, children, homeownership or net worth.
+  The shared data guide now tells skills not to present them as measured results, and `define-my-icp`
+  uses age, gender, education and salary for consumer audiences.
+
 ## Plugin 0.2.2 · 2026-12-15
 
 - `sparktoro-skills-all.zip` holds only the seven marketing skills. `audience-research` stays in the
